@@ -167,12 +167,27 @@ a {
   object-position: center;
 }
 
+.portrait-hero img {
+  left: auto;
+  right: 0;
+  width: min(56vw, 760px);
+  object-position: 62% 30%;
+  filter: saturate(0.85) contrast(1.04);
+}
+
 .hero-shade {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(17, 21, 21, 0.82), rgba(17, 21, 21, 0.2) 54%, rgba(17, 21, 21, 0.46)),
-    linear-gradient(0deg, rgba(17, 21, 21, 0.8), transparent 48%);
+    radial-gradient(circle at 68% 32%, rgba(17, 21, 21, 0.06), rgba(17, 21, 21, 0.34) 30%, rgba(17, 21, 21, 0.74) 70%),
+    linear-gradient(90deg, rgba(17, 21, 21, 0.9), rgba(17, 21, 21, 0.56) 48%, rgba(17, 21, 21, 0.28)),
+    linear-gradient(0deg, rgba(17, 21, 21, 0.8), transparent 52%);
+}
+
+.portrait-hero .hero-shade {
+  background:
+    linear-gradient(90deg, rgba(17, 21, 21, 0.98), rgba(17, 21, 21, 0.84) 42%, rgba(17, 21, 21, 0.34) 74%, rgba(17, 21, 21, 0.16)),
+    linear-gradient(0deg, rgba(17, 21, 21, 0.86), transparent 48%);
 }
 
 .hero-content {
@@ -288,6 +303,28 @@ p {
 
 section:not(.hero) {
   padding: clamp(72px, 10vw, 145px) clamp(20px, 6vw, 90px);
+}
+
+.atmosphere-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+  gap: clamp(30px, 6vw, 82px);
+  align-items: center;
+  background: var(--forest-deep);
+  color: var(--warm);
+}
+
+.atmosphere-image img {
+  width: 100%;
+  min-height: 420px;
+  max-height: 620px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.atmosphere-copy p {
+  color: rgba(244, 240, 232, 0.78);
+  font-size: 18px;
 }
 
 .intro-section {
@@ -588,8 +625,8 @@ textarea {
 }
 
 .site-footer {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1.2fr;
   gap: 20px;
   padding: 28px clamp(20px, 6vw, 90px);
   color: rgba(244, 240, 232, 0.74);
@@ -599,6 +636,10 @@ textarea {
 
 .site-footer p {
   margin: 0;
+}
+
+.site-footer a {
+  color: var(--warm);
 }
 
 @media (max-width: 900px) {
@@ -649,6 +690,7 @@ textarea {
   }
 
   .intro-grid,
+  .atmosphere-section,
   .image-text-section,
   .media-section,
   .contact-section {
@@ -686,6 +728,12 @@ textarea {
   .site-footer {
     display: grid;
     grid-template-columns: 1fr;
+  }
+
+  .portrait-hero img {
+    width: 100%;
+    object-position: 57% 24%;
+    opacity: 0.66;
   }
 
   .button,

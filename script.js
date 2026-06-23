@@ -17,7 +17,8 @@ const copy = {
     brandLabel: "Tõnu Kaljuste home",
     languageLabel: "Language selector",
     imageAlt: {
-      hero: "A conductor silhouette between Baltic forest and concert hall light",
+      hero: "Portrait of Tõnu Kaljuste",
+      atmosphere: "A conductor silhouette between Baltic forest and concert hall light",
       discography: "A score, record, and headphones beside a dark Baltic forest window",
       rehearsal: "A conductor's hands and score during a chamber choir recording session",
     },
@@ -35,6 +36,10 @@ const copy = {
     ],
     factsLabel: "Profile facts",
     facts: ["Born in Estonia", "Founded the Estonian Philharmonic Chamber Choir", "Best Choral Performance", "Extensive recording catalogue"],
+    atmosphereKicker: "Silence and Landscape",
+    atmosphereTitle: "The Baltic horizon behind the sound.",
+    atmosphereCopy:
+      "The visual language of the site connects Kaljuste's international artistic life with the forests, sea, choral memory and listening culture of Estonia.",
     visionKicker: "Artistic Vision",
     visionTitle: "Silence, sound, spirit, memory.",
     visionCopy:
@@ -101,7 +106,8 @@ const copy = {
     options: ["Guest Conducting", "Festival", "Masterclass", "Media", "Recording"],
     submit: "Prepare Enquiry",
     footer:
-      "Concept website prototype · imagery generated for layout use, not official portrait photography.",
+      "Concept website prototype · generated imagery is used as atmospheric layout artwork.",
+    photoCredit: "Portrait photo: Metsavend, CC BY-SA 2.5, via Wikimedia Commons.",
   },
   et: {
     title: "Tõnu Kaljuste | Dirigent",
@@ -114,7 +120,8 @@ const copy = {
     brandLabel: "Tõnu Kaljuste avaleht",
     languageLabel: "Keelevalik",
     imageAlt: {
-      hero: "Dirigendi siluett Balti metsa ja kontserdisaali valguse vahel",
+      hero: "Tõnu Kaljuste portree",
+      atmosphere: "Dirigendi siluett Balti metsa ja kontserdisaali valguse vahel",
       discography: "Partituur, heliplaat ja kõrvaklapid tumeda Balti metsavaatega akna kõrval",
       rehearsal: "Dirigendi käed ja partituur kammerkoori salvestussessioonil",
     },
@@ -132,6 +139,10 @@ const copy = {
     ],
     factsLabel: "Profiili faktid",
     facts: ["Sündinud Eestis", "Asutas Eesti Filharmoonia Kammerkoori", "Parim kooriesitus", "Ulatuslik salvestuste kataloog"],
+    atmosphereKicker: "Vaikus ja maastik",
+    atmosphereTitle: "Balti horisont heli taga.",
+    atmosphereCopy:
+      "Lehe visuaalne keel seob Kaljuste rahvusvahelise kunstilise elu Eesti metsade, mere, koorimälu ja kuulamiskultuuriga.",
     visionKicker: "Kunstiline nägemus",
     visionTitle: "Vaikus, heli, vaim, mälu.",
     visionCopy:
@@ -198,7 +209,8 @@ const copy = {
     options: ["Külalisdirigeerimine", "Festival", "Meistriklass", "Meedia", "Salvestus"],
     submit: "Koosta päring",
     footer:
-      "Kodulehe prototüüp · kujunduspildid on loodud kontseptsiooni jaoks ega ole ametlik portreefotograafia.",
+      "Kodulehe prototüüp · genereeritud pildid on kasutusel atmosfäärilise kujundusmaterjalina.",
+    photoCredit: "Portreefoto: Metsavend, CC BY-SA 2.5, Wikimedia Commonsi kaudu.",
   },
 };
 
@@ -279,6 +291,7 @@ function applyLanguage(language) {
   document.querySelector(".language-switch")?.setAttribute("aria-label", text.languageLabel);
   navToggle?.setAttribute("aria-label", text.navToggle);
   document.querySelector(".hero")?.querySelector("img")?.setAttribute("alt", text.imageAlt.hero);
+  document.querySelector(".atmosphere-image img")?.setAttribute("alt", text.imageAlt.atmosphere);
   document.querySelector(".image-panel img")?.setAttribute("alt", text.imageAlt.discography);
   document.querySelector(".media-image img")?.setAttribute("alt", text.imageAlt.rehearsal);
 
@@ -294,6 +307,10 @@ function applyLanguage(language) {
   setList(".intro-copy p", text.aboutCopy);
   document.querySelector(".facts-strip")?.setAttribute("aria-label", text.factsLabel);
   setList(".facts-strip span", text.facts);
+
+  setText(".atmosphere-section .section-kicker", text.atmosphereKicker);
+  setText("#atmosphere-title", text.atmosphereTitle);
+  setText(".atmosphere-copy p", text.atmosphereCopy);
 
   setText("#vision .section-kicker", text.visionKicker);
   setText("#vision-title", text.visionTitle);
@@ -331,6 +348,7 @@ function applyLanguage(language) {
   setText(".contact-form .button", text.submit);
 
   setText(".site-footer p:nth-child(2)", text.footer);
+  setText(".photo-credit", text.photoCredit);
 
   languageButtons.forEach((button) => {
     const isActive = button.dataset.lang === language;

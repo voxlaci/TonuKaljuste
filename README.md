@@ -14,8 +14,8 @@ Then open `http://127.0.0.1:8080/`.
 
 - `index.html` - single-page website content and metadata
 - `styles.css` - responsive visual system and layout
-- `script.js` - mobile navigation and discography filters
 - `script.js` - language switching, mobile navigation, and discography filters
-- `assets/` - project-local generated visual assets
+- `assets/` - portrait and project-local generated visual assets
 
-Generated imagery is used as concept layout artwork and should be replaced with official photography before a production launch.
+The portrait photo is `TonuKaljuste.jpg` by Metsavend, licensed under CC BY-SA 2.5 via Wikimedia Commons.
+Generated imagery is used as concept layout artwork and should be replaced or approved before a production launch.
