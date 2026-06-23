@@ -17,7 +17,7 @@ const copy = {
     brandLabel: "Tõnu Kaljuste home",
     languageLabel: "Language selector",
     imageAlt: {
-      hero: "Portrait of Tõnu Kaljuste",
+      hero: "TV-style editorial portrait of Tõnu Kaljuste conducting",
       atmosphere: "A conductor silhouette between Baltic forest and concert hall light",
       discography: "A score, record, and headphones beside a dark Baltic forest window",
       rehearsal: "A conductor's hands and score during a chamber choir recording session",
@@ -107,7 +107,7 @@ const copy = {
     submit: "Prepare Enquiry",
     footer:
       "Concept website prototype · generated imagery is used as atmospheric layout artwork.",
-    photoCredit: "Portrait photo: Metsavend, CC BY-SA 2.5, via Wikimedia Commons.",
+    photoCredit: "Hero portrait stylized from the supplied reference photo.",
   },
   et: {
     title: "Tõnu Kaljuste | Dirigent",
@@ -120,7 +120,7 @@ const copy = {
     brandLabel: "Tõnu Kaljuste avaleht",
     languageLabel: "Keelevalik",
     imageAlt: {
-      hero: "Tõnu Kaljuste portree",
+      hero: "Televisiooniliku stiiliga portree Tõnu Kaljustest dirigeerimas",
       atmosphere: "Dirigendi siluett Balti metsa ja kontserdisaali valguse vahel",
       discography: "Partituur, heliplaat ja kõrvaklapid tumeda Balti metsavaatega akna kõrval",
       rehearsal: "Dirigendi käed ja partituur kammerkoori salvestussessioonil",
@@ -210,7 +210,7 @@ const copy = {
     submit: "Koosta päring",
     footer:
       "Kodulehe prototüüp · genereeritud pildid on kasutusel atmosfäärilise kujundusmaterjalina.",
-    photoCredit: "Portreefoto: Metsavend, CC BY-SA 2.5, Wikimedia Commonsi kaudu.",
+    photoCredit: "Hero-portree on stiliseeritud esitatud lähtefoto põhjal.",
   },
 };
 

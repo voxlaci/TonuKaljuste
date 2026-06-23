@@ -15,7 +15,7 @@ Then open `http://127.0.0.1:8080/`.
 - `index.html` - single-page website content and metadata
 - `styles.css` - responsive visual system and layout
 - `script.js` - language switching, mobile navigation, and discography filters
-- `assets/` - portrait and project-local generated visual assets
+- `assets/` - hero portrait and project-local generated visual assets
 
-The portrait photo is `TonuKaljuste.jpg` by Metsavend, licensed under CC BY-SA 2.5 via Wikimedia Commons.
+The hero portrait is a stylized generated version of the supplied reference photo.
 Generated imagery is used as concept layout artwork and should be replaced or approved before a production launch.
